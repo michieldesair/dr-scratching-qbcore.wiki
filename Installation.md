@@ -7,8 +7,8 @@ _If you want to make a installation guide which can be displayed in here? Let me
 1. Download the latest dr-scratching version [here](https://github.com/xDreamLand/dr-scratching-qbcore/releases/)
 2. Extract somewhere in your resources/ folder (you can put it in subfolders if you want)
 3. Head over to `qb-core`
-4. Navigate to `shared.lua`
-5. Add the following line in `QBShared.Items`:
+4. Navigate to `shared/items.lua`
+5. Add the following line (feel free to change it around if you know what you're doing):
 ```lua
   ['scratch_ticket'] 			 = {['name'] = 'scratch_ticket', 				['label'] = 'Scratch Ticket', 				['weight'] = 25, 		['type'] = 'item', 		['image'] = 'scratch_ticket.png', 		['unique'] = false, 		['useable'] = true, 	['shouldClose'] = true,	   ['combinable'] = nil,   ['description'] = 'Odds Are Meant to be Beaten'},
 ```
