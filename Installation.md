@@ -12,6 +12,6 @@ _If you want to make a installation guide which can be displayed in here? Let me
 ```lua
   ['scratch_ticket'] 			 = {['name'] = 'scratch_ticket', 				['label'] = 'Scratch Ticket', 				['weight'] = 25, 		['type'] = 'item', 		['image'] = 'scratch_ticket.png', 		['unique'] = false, 		['useable'] = true, 	['shouldClose'] = true,	   ['combinable'] = nil,   ['description'] = 'Odds Are Meant to be Beaten'},
 ```
-6. Head over to `qb-inventory/images`
+6. Head over to `qb-inventory/html/images`
 7. Put in an image with the name `scratch_ticket.png`
 8. All set, check the console for errors, if none try it out in-game: `/giveitem [your_playerid] scratch_ticket 1`, you can now add it into your shop or do whatever you want with it. You just have to give the item to the player.
